@@ -33,3 +33,15 @@ and weather information.
 ## Machine Learning
 Linear Regression is used to predict solar
 power generation.
+## 7. How to Run the Project
+
+1. Download or clone this GitHub repository.
+2. Install Python on your computer.
+3. Install the required libraries:
+   `pip install pandas numpy matplotlib seaborn scikit-learn`
+4. Open the project folder in Python or Jupyter Notebook.
+5. Run the data cleaning script.
+6. Run the feature selection script.
+7. Run the model comparison script.
+8. Run the solar trends analysis script.
+9. View the generated graphs and model results.
